@@ -15,7 +15,7 @@ const doodleFiles = [
     "March 8, 2017.jpg",
     "May 18, 2025.jpg",
     "November 17, 2025.jpg",
-    "October 9, 2026.jpg",
+    "October 9, 2025.jpg",
     "September 8, 2025.jpg",
 ];
 
